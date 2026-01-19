@@ -1,3 +1,5 @@
+<link rel="icon" type="image/png" href="https://purushotham5.github.io/StrongBase.edu/another-broucher-logo-removebg-preview.png" />
+
 <p align="center">
   <img src="https://purushotham5.github.io/StrongBase.edu/another-broucher-logo-removebg-preview.png" alt="ProgMaster Private Limited Logo" width="160"/>
 </p>
